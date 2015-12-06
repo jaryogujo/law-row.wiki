@@ -3,6 +3,7 @@
 - http-request : https://github.com/request/request
 - cheerio : https://github.com/cheeriojs/cheerio
 - phantomjs : http://phantomjs.org/
+  - pahntomjs-node : https://github.com/sgentle/phantomjs-node
 
 튜토리얼
 ---
