@@ -3,12 +3,16 @@
 http://www.nytimes.com/newsgraphics/2013/11/30/football-conferences/
 ![](http://i.imgur.com/RYgDpee.png)
 
-## 1.2 National Geographic's Egyptian Twitter Graphic
+
+## 1.2 
+http://vis4.net/blog/posts/guttenberg-plagiarism/
+
+## 1.3 National Geographic's Egyptian Twitter Graphic
 http://ngm.nationalgeographic.com/2011/07/middle-east-youth/twitter-graphic?source=link_tw20110629ngm-tw
 
 ![](http://ngm.nationalgeographic.com/2011/07/middle-east-youth/img/twitter-blackout-graphic-750.gif)
 
-## 1.3 Visualizing the text of (children's) book series: Visualizations
+## 1.4 Visualizing the text of (children's) book series: Visualizations
 
 http://research.microsoft.com/en-us/projects/bookviz/visualization.aspx
 ![](http://research.microsoft.com/en-us/projects/bookviz/wholetext_lyra_w1ll_long_crop.jpg)
