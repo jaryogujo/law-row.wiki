@@ -1,0 +1,1 @@
+[용어 사전](https://github.com/jaryogujo/law-row/wiki/%EA%B5%AD%ED%9A%8C-%EA%B4%80%EB%A0%A8-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)
