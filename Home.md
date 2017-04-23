@@ -12,3 +12,4 @@
 - [입법과 법률 개정 절차](https://docs.google.com/document/d/1LMFW7DadX8kH7vcZZLiZCGJbyVJncM6YFmmiYBDQ2dw/edit#heading=h.5xr6s5eflz9g)
 - [국회 관련 용어 사전](https://github.com/jaryogujo/law-row/wiki/%EA%B5%AD%ED%9A%8C-%EA%B4%80%EB%A0%A8-%EC%9A%A9%EC%96%B4-%EC%82%AC%EC%A0%84)
 - [국회 상임위원회 변화](https://docs.google.com/spreadsheets/d/1VUE8_7Vfs1YSqUqCNtGd4lb6DakznIo4c9e1Bfep_kI/edit#gid=0)
+- [국회, 법률 관련 웹페이지 모음](https://github.com/jaryogujo/law-row/wiki/국회,-법률-관련-웹페이지-모음)
